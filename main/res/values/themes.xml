@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema utama aplikasi -->
+    <style name="Theme.UjianApp" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Warna utama aplikasi -->
+        <item name="colorPrimary">@color/biru</item>
+        <item name="colorPrimaryDark">@color/purple_700</item>
+        <item name="colorAccent">@color/teal_200</item>
+
+        <!-- Warna status bar -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+
+        <!-- Warna background default -->
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+</resources>
